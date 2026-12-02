@@ -54,6 +54,6 @@ corollary ask "Dock aspirin into COX-2 (PDB 5F19) and summarise the best pose" -
 
 ## Elsewhere
 
-[Website](https://corollary-labs.com) · [Science AI Radar](https://corollary-labs.com/radar), daily notes on new AI releases for science · [Hugging Face](https://huggingface.co/Corollary-Labs), with a free trial Space for each model · [YouTube](https://www.youtube.com/@CorollaryLabs) · [LinkedIn](https://www.linkedin.com/company/corollary-labs/)
+[Website](https://corollary-labs.com) · [Science AI Radar](https://corollary-labs.com/radar), daily notes on new AI releases for science · [Hugging Face](https://huggingface.co/Corollary-Labs), with free trial Spaces for many of the models · [YouTube](https://www.youtube.com/@CorollaryLabs) · [LinkedIn](https://www.linkedin.com/company/corollary-labs/)
 
 <sub>Corollary is a non-commercial research demonstrator, free to use and provided without warranty, operated by Kernel Science SRL. It is not for clinical, diagnostic or safety-critical decisions. Each model keeps its own licence, shown on its page.</sub>
