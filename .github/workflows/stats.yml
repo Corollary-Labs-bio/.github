@@ -1,0 +1,28 @@
+name: Refresh the profile figures
+
+on:
+  schedule:
+    - cron: "29 5 * * 1" # Mondays, 05:29 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_stats.py
+      - name: Commit what changed
+        run: |
+          if git diff --quiet; then
+            echo "Figures unchanged."
+            exit 0
+          fi
+          git config user.name "Corollary Agent"
+          git config user.email "agent@corollary-labs.com"
+          git add profile/README.md
+          git commit -m "Refresh the profile figures"
+          git push
