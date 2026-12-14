@@ -16,10 +16,10 @@
 <!-- stats:start -->
 | | |
 |---|---|
-| **217** of 409 open scientific AI models | run online: structure prediction, protein design, docking, genomics, chemistry, imaging |
-| **107** scientific databases | queried live by the agent, with no API key of your own |
+| **218** of 420 open scientific AI models | run online: structure prediction, protein design, docking, genomics, chemistry, imaging |
+| **108** scientific databases | queried live by the agent, with no API key of your own |
 | **51** bioinformatics programs · **143** nf-core pipelines | installed and run for you |
-| **255** datasets | browse rows, schema and statistics in the browser |
+| **257** datasets | browse rows, schema and statistics in the browser |
 <!-- stats:end -->
 
 ## What is here
