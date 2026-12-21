@@ -18,7 +18,7 @@
 |---|---|
 | **218** of 420 open scientific AI models | run online: structure prediction, protein design, docking, genomics, chemistry, imaging |
 | **108** scientific databases | queried live by the agent, with no API key of your own |
-| **51** bioinformatics programs · **143** nf-core pipelines | installed and run for you |
+| **54** bioinformatics programs · **143** nf-core pipelines | installed and run for you |
 | **257** datasets | browse rows, schema and statistics in the browser |
 <!-- stats:end -->
 
